@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+
+mysql-data/
+# no se si habia que eliminar la carpeta mysql-data/ o ponerlo aqui en el git ignore 
+# pero si no hacia esto no me deja hacer el comit 
